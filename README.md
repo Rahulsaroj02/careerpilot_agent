@@ -8,7 +8,7 @@ The application uses **LangGraph** to orchestrate multiple AI workflow nodes and
 
 ## ✨ Features
 
-- 🎯 Intelligent career role matching using Google Gemini
+- 🎯 Intelligent career role matching using Groq API
 - 📊 Skill gap analysis
 - 🛣 Personalized learning roadmap generation
 - 💡 Project recommendations based on career goals
@@ -25,7 +25,7 @@ The application uses **LangGraph** to orchestrate multiple AI workflow nodes and
 - FastAPI
 - LangGraph
 - LangChain
-- Google Gemini API
+- Groq API
 - Pandas
 
 ### Frontend
