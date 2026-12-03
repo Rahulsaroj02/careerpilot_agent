@@ -2,7 +2,7 @@
 
 CareerPilot AI Agent is an AI-powered career guidance system that helps students and job seekers identify the right career path based on their education, current skills, and target role.
 
-The application uses **LangGraph** to orchestrate multiple AI workflow nodes and **Google Gemini** through **LangChain** to perform intelligent role matching and generate personalized career recommendations.
+The application uses **LangGraph** to orchestrate multiple AI workflow nodes and **Groq API** through **LangChain** to perform intelligent role matching and generate personalized career recommendations.
 
 ---
 
